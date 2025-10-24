@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-=b-83*ko=1h7cpm*i06kg(7zxek0om9_)x8^8pa*&8^)gi^v7_
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['noteapp-1-j9bn.onrender.com']
 
 
 # Application definition
@@ -77,10 +77,10 @@ WSGI_APPLICATION = 'notesproject.wsgi.application'
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.postgresql',
-        'NAME': "notes-db",
-        'USER': 'postgres',
-        'PASSWORD': 'chizoba',
-        'HOST': 'localhost',
+        'NAME': "noteapp_db_b5yq",
+        'USER': 'noteapp_db_b5yq_user',
+        'PASSWORD': 'DJ5PdvGCehbGevHPy2KzxIGejGGejC1E',
+        'HOST': 'dpg-d3p6q8d6ubrc73apq5e0-a.oregon-postgres.render.com',
         'PORT': 5432,
     }
 }
